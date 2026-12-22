@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Local data
+data/
+
+# Generated experiment artefacts
+artifacts/
+runs/
+
+# Model weights and embeddings
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pt
+*.safetensors
+
+# Temporary files
+*.tmp
+*.log

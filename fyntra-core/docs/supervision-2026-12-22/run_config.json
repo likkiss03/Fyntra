@@ -1,0 +1,82 @@
+{
+    "run_id": "20261221_130224_446670",
+    "model_config": {
+        "project": {
+            "name": "Fyntra",
+            "version": "0.1.0",
+            "random_state": 42
+        },
+        "dataset": {
+            "source": "SEC_EDGAR",
+            "form": "10-K",
+            "section": "Item_1A",
+            "minimum_section_words": 200
+        },
+        "chunking": {
+            "target_words": 150,
+            "preferred_maximum_words": 220,
+            "minimum_words": 50
+        },
+        "representation": {
+            "model_name": "answerdotai/ModernBERT-base",
+            "embedding_dimensions": 768,
+            "pooling": "masked_mean",
+            "normalize_embeddings": true
+        },
+        "boilerplate": {
+            "mode": "BP2",
+            "lambda": 0.5
+        },
+        "company_history": {
+            "reference_policy": "latest_previous_filing"
+        },
+        "industry_peers": {
+            "grouping_method": "sic",
+            "minimum_peer_companies": 2,
+            "reference_policy": "latest_earlier_filing_per_peer",
+            "exclude_target_company": true
+        },
+        "fusion": {
+            "alpha": 0.5,
+            "missing_reference_policy": "available_component"
+        },
+        "evaluation": {
+            "review_budgets": [
+                10,
+                20,
+                50
+            ]
+        },
+        "output": {
+            "save_passage_evidence": true,
+            "save_reference_coverage": true,
+            "save_experiment_configuration": true
+        }
+    },
+    "embedding_config": {
+        "model_name": "answerdotai/ModernBERT-base",
+        "requested_revision": "main",
+        "resolved_revision": null,
+        "pooling": "attention_masked_token_mean",
+        "normalisation": "L2",
+        "training_performed": false,
+        "truncation": false,
+        "context_limit": 8192,
+        "max_observed_tokens": 330,
+        "chunk_count": 1940,
+        "embedding_dimensions": 768,
+        "batch_size": 8,
+        "device": "cuda",
+        "torch_version": "2.14.1+cu130",
+        "transformers_version": "5.24.1",
+        "source_sha256": "1c84d92965b314f18cd197150b4f872dc7c6600b252f58052340b5031112984b",
+        "embeddings_sha256": "5d831becdd3625de6dd4cd0ac66c115955c95ddc57404c0fad46ceea0c91dd4b"
+    },
+    "filing_metadata_sha256": "ff8c12c541af04d1cb3d2630ca0fde1fcf0703ab15d03156029bd249fcde63fc",
+    "deviation_formula": "(1 - cosine_similarity) / 2",
+    "configurations": [
+        "BP0",
+        "BP1",
+        "BP2"
+    ]
+}

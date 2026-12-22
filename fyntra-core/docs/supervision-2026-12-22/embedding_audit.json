@@ -1,0 +1,19 @@
+{
+    "model_name": "answerdotai/ModernBERT-base",
+    "model_revision": null,
+    "chunks": 1940,
+    "filings": 30,
+    "companies": 6,
+    "embedding_shape": [
+        1940,
+        768
+    ],
+    "embedding_dtype": "float32",
+    "minimum_vector_norm": 0.9999998211860657,
+    "maximum_vector_norm": 1.0000001192092896,
+    "non_finite_values": 0,
+    "source_checksum_valid": true,
+    "embedding_checksum_valid": true,
+    "row_alignment_valid": true,
+    "local_corpus_matches": true
+}

@@ -31,3 +31,6 @@ env/
 .DS_Store
 Thumbs.db
 
+
+/fraud-analysis/sec_item1a/sec_item1a_peer_data/
+/fraud-analysis/sec_item1a/sec_item1a_pnc_data/

@@ -1,0 +1,38 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- D:\L6\fyp_phase_1\PoC\fyntra-core\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\L6\fyp_phase_1\PoC\fyntra-core
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 27 items
+
+tests/test_contracts.py::test_valid_chunks PASSED                        [  3%]
+tests/test_contracts.py::test_duplicate_chunk_ids PASSED                 [  7%]
+tests/test_contracts.py::test_empty_text PASSED                          [ 11%]
+tests/test_contracts.py::test_invalid_date PASSED                        [ 14%]
+tests/test_contracts.py::test_invalid_word_count PASSED                  [ 18%]
+tests/test_contracts.py::test_invalid_chunk_sequence PASSED              [ 22%]
+tests/test_contracts.py::test_summary PASSED                             [ 25%]
+tests/test_peers.py::test_select_latest_peer_per_company PASSED          [ 29%]
+tests/test_peers.py::test_temporal_and_company_exclusion PASSED          [ 33%]
+tests/test_peers.py::test_missing_sic PASSED                             [ 37%]
+tests/test_peers.py::test_latest_filing_industry_classification PASSED   [ 40%]
+tests/test_peers.py::test_integrated_peer_scoring PASSED                 [ 44%]
+tests/test_references.py::test_latest_previous_filing PASSED             [ 48%]
+tests/test_references.py::test_no_history PASSED                         [ 51%]
+tests/test_references.py::test_excludes_other_companies PASSED           [ 55%]
+tests/test_references.py::test_future_filing_excluded PASSED             [ 59%]
+tests/test_references.py::test_same_date_excluded PASSED                 [ 62%]
+tests/test_references.py::test_unknown_target PASSED                     [ 66%]
+tests/test_references.py::test_history_pairs PASSED                      [ 70%]
+tests/test_references.py::test_metadata_alignment PASSED                 [ 74%]
+tests/test_scoring.py::test_identical_vectors PASSED                     [ 77%]
+tests/test_scoring.py::test_orthogonal_vectors PASSED                    [ 81%]
+tests/test_scoring.py::test_invalid_vectors PASSED                       [ 85%]
+tests/test_scoring.py::test_boilerplate_modes PASSED                     [ 88%]
+tests/test_scoring.py::test_weighted_anomaly_score PASSED                [ 92%]
+tests/test_scoring.py::test_zero_weight PASSED                           [ 96%]
+tests/test_scoring.py::test_integrated_history_scoring PASSED            [100%]
+
+============================= 27 passed in 2.64s ==============================
+

@@ -1,0 +1,49 @@
+project:
+  name: Fyntra
+  version: "0.1.0"
+  random_state: 42
+
+dataset:
+  source: SEC_EDGAR
+  form: 10-K
+  section: Item_1A
+  minimum_section_words: 200
+
+chunking:
+  target_words: 150
+  preferred_maximum_words: 220
+  minimum_words: 50
+
+representation:
+  model_name: answerdotai/ModernBERT-base
+  embedding_dimensions: 768
+  pooling: masked_mean
+  normalize_embeddings: true
+
+boilerplate:
+  mode: BP2
+  lambda: 0.5
+
+company_history:
+  reference_policy: latest_previous_filing
+
+industry_peers:
+  grouping_method: sic
+  minimum_peer_companies: 2
+  reference_policy: latest_earlier_filing_per_peer
+  exclude_target_company: true
+
+fusion:
+  alpha: 0.5
+  missing_reference_policy: available_component
+
+evaluation:
+  review_budgets:
+    - 10
+    - 20
+    - 50
+
+output:
+  save_passage_evidence: true
+  save_reference_coverage: true
+  save_experiment_configuration: true

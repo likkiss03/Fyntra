@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fyntra"
+version = "0.1.0"
+description = "Boilerplate-aware contextual anomaly detection for regulatory filings"
+requires-python = ">=3.10"
+
+dependencies = [
+    "numpy>=1.24,<3",
+    "pandas>=2.0,<3",
+    "scikit-learn>=1.3,<2",
+    "PyYAML>=6.0,<7",
+    "requests>=2.31,<3",
+    "beautifulsoup4>=4.12,<5",
+    "lxml>=5,<7"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
